@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PublishConfigData" autoUpload="Always" serverName="root@connect.westd.seetacloud.com:27909 password (7)" remoteFilesAllowedToDisappearOnAutoupload="false" confirmBeforeUploading="false">
+    <option name="confirmBeforeUploading" value="false" />
+    <serverData>
+      <paths name="root@connect.westc.gpuhub.com:19428 password">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/autodl-fs/data/EMG-Mobile-Net" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@connect.westc.gpuhub.com:40367 password">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/tmp/pycharm_project_224" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@connect.westc.gpuhub.com:40367 password (2)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/tmp/pycharm_project_346" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@connect.westc.gpuhub.com:40367 password (3)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/autodl-fs/data/EMG-Mobile-Net/TimeGAN-pytorch-main (2)" local="$PROJECT_DIR$/TimeGAN-pytorch-main (2)" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@connect.westd.seetacloud.com:17047 password">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/autodl-fs/data/EMG-Mobile-Net/AC-TimeGAN" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@connect.westd.seetacloud.com:17047 password (2)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/autodl-fs/data/EMG-Mobile-Net/AC-TimeGAN" local="$PROJECT_DIR$/AC-TimeGAN" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@connect.westd.seetacloud.com:17047 password (3)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/autodl-fs/data/EMG-Mobile-Net" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@connect.westd.seetacloud.com:17047 password (4)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/autodl-fs/data/EMG-Mobile-Net" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@connect.westd.seetacloud.com:17047 password (5)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/autodl-fs/data/EMG-Mobile-Net/AC-TimeGAN" local="$PROJECT_DIR$/AC-TimeGAN" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@connect.westd.seetacloud.com:27909 password">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/tmp/pycharm_project_855" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@connect.westd.seetacloud.com:27909 password (2)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/tmp/pycharm_project_16" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@connect.westd.seetacloud.com:27909 password (3)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/tmp/pycharm_project_12" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@connect.westd.seetacloud.com:27909 password (4)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/tmp/pycharm_project_229" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@connect.westd.seetacloud.com:27909 password (5)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/tmp/pycharm_project_685" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@connect.westd.seetacloud.com:27909 password (6)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/tmp/pycharm_project_126" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@connect.westd.seetacloud.com:27909 password (7)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/root/autodl-tmp/AC-TimeGAN-Debug" local="$PROJECT_DIR$/AC-TimeGAN-Debug" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@connect.westd.seetacloud.com:42177 password">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/autodl-fs/data/EMG-Mobile-Net" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@connect.westd.seetacloud.com:42177 password (2)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/autodl-fs/data/EMG-Mobile-Net/AC-TimeGAN" local="$PROJECT_DIR$/AC-TimeGAN" />
+          </mappings>
+        </serverdata>
+      </paths>
+    </serverData>
+    <option name="myAutoUpload" value="ALWAYS" />
+  </component>
+</project>
